@@ -1,4 +1,4 @@
-# MoT3DVG: A Benchmark for Outdoor 3D Visual Grounding with Motion-Aware Descriptions and Temporal Cues
+# MoT3DVG: A Benchmark for Outdoor 3D Visual Grounding with Motion-Aware Descriptions and Temporal Cues (NeurIPS 2026)
 ## About Dataset
 [MoT3DVG](https://www.kaggle.com/datasets/nuonepeacey/mot3dvg/data) is built upon the nuScenes dataset, with additional motion-aware descriptions supplemented to provide language prompts for outdoor 3D visual grounding task.
 <img width="762" height="238" alt="image" src="https://github.com/user-attachments/assets/f1a8f1ed-1409-4034-aa29-cf5198187a10" />
